@@ -19,17 +19,17 @@
 
 **Repositório GitHub:**  
 ```
-https://github.com/Kerllonwz/Orienta-o_a_objetos
+https://github.com/Kerllonwz/exercicio_cypress
 ```
 
 **Branch do Exercício:**  
 ```
-exercicio_cypress
+main
 ```
 
-**Link Direto da Branch:**  
+**Link Direto do Repositório:**  
 ```
-https://github.com/Kerllonwz/Orienta-o_a_objetos/tree/exercicio_cypress
+https://github.com/Kerllonwz/exercicio_cypress
 ```
 
 **Pasta do Projeto:**  
@@ -219,11 +219,11 @@ Este projeto demonstra conhecimento em:
 ## 📧 Próximos Passos
 
 1. ✅ Projeto finalizado
-2. ✅ Código commitado na branch `exercicio_cypress`
-3. ✅ Branch enviada para GitHub
+2. ✅ Código commitado na branch `main`
+3. ✅ Código enviado para GitHub
 4. ⏳ **Enviar o link na plataforma EBAC:**
    ```
-   https://github.com/Kerllonwz/Orienta-o_a_objetos/tree/exercicio_cypress
+   https://github.com/Kerllonwz/exercicio_cypress
    ```
 
 ---

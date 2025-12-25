@@ -9,15 +9,15 @@
 **URL para copiar e enviar na plataforma:**
 
 ```
-https://github.com/Kerllonwz/Orienta-o_a_objetos/tree/exercicio_cypress
+https://github.com/Kerllonwz/exercicio_cypress
 ```
 
 ---
 
 ### 📂 Localização dos Arquivos
 
-**Branch:** `exercicio_cypress`  
-**Pasta:** `31_Cypress/`
+**Branch:** `main`  
+**Repositório:** `exercicio_cypress`
 
 ---
 
